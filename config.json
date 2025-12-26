@@ -1,0 +1,10 @@
+{
+    "password": "BestAcc123",
+    "smsPoolApiKey": "",
+    "daisyApiKey": "",
+    "delay": 0,
+    "version": {
+        "platformVersion": "usweb-1.233.1-8fa35ef97ec792797d7e45f6351dcc65796656b3-2171430r"
+    },
+    "useDaisy": true
+}
